@@ -1,0 +1,8 @@
+package notification;
+
+public class SmsNotification implements Notification {
+    @Override
+    public void send(String recipient, String message) {
+        System.out.println("[SMS] Para: " + recipient + " | Mensagem: " + message);
+    }
+}
